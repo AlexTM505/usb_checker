@@ -1,0 +1,20 @@
+{
+  "Halk Bank": [
+    {
+      "vid": "0781",
+      "pid": "5581",
+      "vendor": "SanDisk",
+      "product": "Ultra",
+      "friendly_name": "SanDisk Ultra"
+    }
+  ],
+  "Senagat Bank": [
+    {
+      "vid": "0951",
+      "pid": "1666",
+      "vendor": "Kingston",
+      "friendly_name": "Kingston DT100"
+    }
+  ],
+  "Rysgal Bank": []
+}
